@@ -1,5 +1,6 @@
 // app.js
-import { book, student } from './book.js';
+import { book } from './book.js';
+import { student } from './student.js';
 
 console.log("---------------------------------------------------------------")
 console.log(book.getBookDetails());
